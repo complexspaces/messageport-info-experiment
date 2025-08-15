@@ -1,0 +1,10 @@
+[package]
+name = "messageport-info-experiment"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+objc2-core-foundation = { version = "0.3", default-features = false, features = ["CFData", "CFDate", "CFRunLoop", "CFMessagePort", "CFString", "std"] }
+objc2-security = { version = "0.3", default-features = false, features = ["CSCommon", "SecBase", "SecCode"] }
+mach2 = "0.5"
